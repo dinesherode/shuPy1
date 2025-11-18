@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+static/
+
+# Environment & Secrets
+.env
+*.env
+.env.* 
+.env.local
+secret_key.txt
+
+# Virtual Environment
+venv/
+env/
+.venv/
+ENV/
+
+menv/
+.menv
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Byte-compiled / cache
+*.py[cod]
+*$py.class
+
+# Django Migrations (optional — only ignore if you want)
+# **Usually DO NOT ignore migration files**
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Pip installer files
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Coverage / testing
+coverage/
+htmlcov/
+.pytest_cache/
+.coverage
+.cache
+
+# MyPy
+.mypy_cache/
+
+# Build
+build/
+dist/
+*.egg-info/
